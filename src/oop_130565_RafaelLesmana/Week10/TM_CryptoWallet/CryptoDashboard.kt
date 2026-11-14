@@ -2,4 +2,8 @@ package oop_130565_RafaelLesmana.Week10.TM_CryptoWallet
 
 fun main() {
     val coinRepo = WalletRepository<Coin>()
+
+    coinRepo.add(Coin("BTC", 1.5))
+    coinRepo.add(Coin("ETH", 12.0))
+    coinRepo.add(Coin("USDT", 2500.0))
 }
