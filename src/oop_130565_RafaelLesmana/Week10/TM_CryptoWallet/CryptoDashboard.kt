@@ -8,4 +8,9 @@ fun main() {
     coinRepo.add(Coin("USDT", 2500.0))
 
     val response = ApiResponse("200 OK", coinRepo.getAll())
+
+    println("=== STATUS RESPONS: ${response.status} ===")
+    response.data.forEach { coin ->
+        println("Koin: ${coin.name}, Saldo: ${coin.balance}")
+    }
 }
