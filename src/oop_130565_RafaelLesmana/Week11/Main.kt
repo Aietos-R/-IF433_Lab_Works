@@ -14,4 +14,10 @@ fun main() {
         length * 2
     }
     println("Hasil kalkulasi run: $result")
+
+    val newUser = User("Budi", 20).apply {
+        age = 21
+    }.also {
+        println("User baru berhasil dibuat: $it")
+    }
 }
