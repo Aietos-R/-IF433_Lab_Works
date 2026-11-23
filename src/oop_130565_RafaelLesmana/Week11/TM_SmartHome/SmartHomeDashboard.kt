@@ -22,4 +22,13 @@ fun main() {
         println("(LOG) Kamera terhubung: ${it.name}")
         homeDevices.add(it)
     }
+
+    val acUnit = run {
+        val ac = SmartDevice("Daikin Inverter (Kabel 3x2.5)", "HVAC", false, 800)
+        ac
+    }
+    homeDevices.add(acUnit)
+
+    val petFeeder = SmartDevice("Picolo's Auto Feeder", "Pet Care", true, 10)
+    homeDevices.add(petFeeder)
 }
