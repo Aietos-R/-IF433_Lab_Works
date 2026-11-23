@@ -31,4 +31,10 @@ fun main() {
 
     val petFeeder = SmartDevice("Picolo's Auto Feeder", "Pet Care", true, 10)
     homeDevices.add(petFeeder)
+
+    println("\n=== PENCARIAN PERANGKAT KAMERA ===")
+    val searchResult = homeDevices.find { it.category == "Camera" }
+    searchResult?.let {
+        println(it.diagnose())
+    }
 }
