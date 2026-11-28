@@ -18,3 +18,17 @@ class BankAccount(var balance: Double) {
         println("Withdrawing successful. Remaining balance: $balance")
     }
 }
+
+fun main() {
+    println("=== TEST MULTIPLE CATCH ===")
+    val account = BankAccount(100.0)
+    try {
+        account.withdraw(150.0)
+    } catch (e: InsufficientFundsException) {
+        println("Cought Domain Error: Uang tidak cukup. ${e.message}")
+    } catch (e: IllegalArgumentException) {
+        println("Cought Domain Error: Input tidak valid. ${e.message}")
+    } catch (e: Exception) {
+        println("Cought General Error: Terjadi kesalahan tidak terduga.")
+    }
+}
