@@ -10,5 +10,17 @@ fun main() {
 
     file.appendText("Line 2 : Menambahkan konfigurasi baru.\n")
         println("Teks berhasil di-append.")
+
+    println("============ TEST READ TEXT ============")
+    val fullContent = file.readText()
+    println("Membaca sekaligus : \n $fullContent")
+
+    println(" =========== TEST READ LINE ============")
+    val lines = file.readLines()
+    lines.forEachIndexed { index, line ->
+        println("Isi index $index: $line")
+    }
 }
+
+
 
