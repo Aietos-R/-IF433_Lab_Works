@@ -48,3 +48,12 @@ fun loadTrades(path: String): List<TradeRecord> {
         emptyList()
     }
 }
+
+fun main() {
+    val sampleTrades = listOf(
+        TradeRecord(1, "BTCUSDT", "Long", 500.0, 75.5),
+        TradeRecord(2, "ETHUSDT", "Short", 300.0, -20.0),
+        TradeRecord(3, "SOLUSDT", "Long", 250.0, 40.0)
+    )
+    saveTrades(sampleTrades, "crypto_trades.csv")
+}
