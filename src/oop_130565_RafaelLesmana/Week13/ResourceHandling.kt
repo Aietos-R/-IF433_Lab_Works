@@ -1,6 +1,7 @@
 package oop_130565_RafaelLesmana.Week13
 
 import java.io.File
+import java.lang.System.out
 
 fun main() {
     println(" === TEST UNSAFE RESOURCE HANDLING ===")
@@ -12,4 +13,13 @@ fun main() {
 
     writer.close()
     println("Proses penulisan unsafe selesai.")
+
+    println("\n === TEST SAFE RESOURCE HANDLING ===")
+    val safeFile = File("safe_logs.txt")
+    safeFile.printWriter().use { writer ->
+        for (i in 1..100) {
+            out.println("Safe Log entry #$i: System status OK.")
+        }
+    }
+    println("100 baris log berhasil di-generate dengan sangat aman.")
 }
