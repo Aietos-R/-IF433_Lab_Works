@@ -21,5 +21,8 @@ fun fromCsvTrade(line: String): TradeRecord? {
         val margin = parts[3].trim().toDouble()
         val pnl = parts[4].trim().toDouble()
         TradeRecord(id, symbol, type, margin, pnl)
+    } catch (e: Exception) {
+        println("(Log) Data korup diabaikan: $line")
+        null
     }
 }
