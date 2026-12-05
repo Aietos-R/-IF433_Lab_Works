@@ -1,8 +1,8 @@
 package oop_130565_RafaelLesmana.Week13
 
-data class Student( val name: String, val age: Int, val gpa: Double) {
+data class Student( val name: String, val age: Int, val gpa: Double)
 
-    fun Student.toCsv() = "$name,$age,$gpa"
+fun Student.toCsv() = "$name,$age,$gpa"
 
     fun fromCsv(line: String): Student {
         val parts = line.split(",")
@@ -12,5 +12,3 @@ data class Student( val name: String, val age: Int, val gpa: Double) {
             gpa = parts[2].toDouble()
         )
     }
-
-}
