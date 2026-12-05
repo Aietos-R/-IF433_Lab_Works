@@ -62,4 +62,10 @@ fun main() {
     val loadedData = loadTrades("crypto_trades.csv")
     val totalPnl = loadedData.sumOf { it.pnl }
 
+    println("\n=== DAFTAR TRADE VALID ===")
+    loadedData.forEach { trade ->
+        println("ID: ${trade.id} | ${trade.symbol} (${trade.type}) | Margin: ${trade.margin} | PnL: ${trade.pnl}")
+    }
+    println("==== TOTAL PnL BERSIH: $totalPnl ====")
+
 }
